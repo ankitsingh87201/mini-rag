@@ -49,7 +49,7 @@ A production-ready Retrieval-Augmented Generation (RAG) application built with *
    npm run dev
    ```
 
-5. Open [http://localhost:3000](http://localhost:3000).
+5. Open (https://mini-rag-wine.vercel.app/).
 
 > **Note on embedding dimensions:** `jina-embeddings-v3` natively outputs **1024**-dimensional vectors and supports Matryoshka truncation _down_ to 32/64/128/256/512/768/1024 � it cannot produce 1536 dims. The `.env.example` defaults follow the assignment spec (1536). To actually run against `jina-embeddings-v3`, set `EMBEDDING_DIMENSIONS=1024` and `PINECONE_DIMENSIONS=1024` (and create the Pinecone index with 1024 dims), or use a Jina model that supports 1536 dims. Both values are wired through env vars so they stay aligned.
 
